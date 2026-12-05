@@ -104,6 +104,13 @@ The smart contract verifies signatures to confirm identity.
 
 
 
+<img width="1600" height="908" alt="e26d9b6a-5aa5-423c-802c-a67e495c58a5" src="https://github.com/user-attachments/assets/477e7424-fabe-4240-bfe7-eba6005f359d" />
+
+
+<img width="1600" height="905" alt="789f4644-5870-4287-8582-97ef25e6a7f5" src="https://github.com/user-attachments/assets/c8f66036-5970-4c03-9033-24aeba5aea8a" />
+
+
+
 # High-Level Overview:
 Eliminates password hacks & phishing attacks.
 
